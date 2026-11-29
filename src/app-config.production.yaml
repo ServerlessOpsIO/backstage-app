@@ -128,7 +128,7 @@ catalog:
       rules:
         - allow: [Template]
     - type: url
-      target: https://github.com/ServerlessOpsIO/backstage-aws-agentcore-template/blob/main/template.yaml
+      target: https://github.com/ServerlessOpsIO/backstage-aws-agentcore-template/blob/main/template-general.yaml
       rules:
         - allow: [Template]
     - type: url
