@@ -184,6 +184,16 @@ app:
             - title: Infrastructure
               filter:
                 metadata.tags: { "$contains": "infrastructure" }
+            - title: Agents
+              filter:
+                $all:
+                  - metadata.tags: { "$contains": "agent" }
+                  - metadata.tags: { "$contains": "ai" }
+            - title: Specs
+              filter:
+                $all:
+                  - metadata.tags: { "$contains": "spec" }
+                  - metadata.tags: { "$contains": "workflow" }
     - page:catalog-unprocessed-entities
 
 organization:
